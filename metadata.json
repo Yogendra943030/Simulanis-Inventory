@@ -1,0 +1,7 @@
+{
+  "name": "Simulanis",
+  "description": "Enterprise Asset Management & Gate Verification Portal",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
